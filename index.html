@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920" />
+  <title>ohora</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@1,600&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="page">
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header__logo">
+      <a href="#" aria-label="ohora 홈"><img src="images/ohora_logo_black.png" alt="ohora" /></a>
+    </div>
+    <nav class="header__nav">
+      <a href="#">스토어</a>
+      <a href="#">이벤트</a>
+      <a href="#">브랜드 소개</a>
+    </nav>
+    <div class="header__util">
+      <form class="header__search" role="search" onsubmit="return false">
+        <input type="search" aria-label="검색" />
+        <button type="submit" class="header__search-icon" aria-label="검색">
+          <img src="icons/search.svg" alt="" />
+        </button>
+      </form>
+      <a href="#" class="header__user" aria-label="마이페이지"><img src="icons/user.svg" alt="" /></a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img class="hero__bg" src="images/ff0f3eed-888b-4029-aa09-3c482cf86f9b.png" alt="" />
+    <div class="hero__text">
+      <p class="hero__eyebrow">OHORA · NATURAL GLOW</p>
+      <div class="hero__copy">
+        <h1 class="hero__title"><span class="fw-400">달콤하게 녹아드는</span><br /><span class="fw-700">나만의 글로우</span></h1>
+        <p class="hero__desc">초콜릿처럼 깊고 부드러운 무드, 손끝에 자연스러운 윤기를 더해보세요</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category -->
+  <section class="category">
+    <div class="category__head">
+      <h2 class="category__title">손끝의 취향을 발견하다</h2>
+      <p class="category__sub">나의 취향과 사용 목적에 맞춰 지금 필요한 네일을 찾아보세요</p>
+    </div>
+    <div class="category__list scroll-x" data-progress="category-progress">
+      <div class="category__item">
+        <div class="category__info">
+          <div class="category__texts">
+            <h3 class="category__name">리얼 젤팁</h3>
+            <p class="category__desc ls-32">완성된 젤팁으로 간편하게, 입체감과<br />광택이 돋보이는 네일을 연출하세요</p>
+          </div>
+          <a href="#" class="link-more link-more--black">보러가기<img src="icons/chevron-right.svg" alt="" /></a>
+        </div>
+        <div class="category__media media"><img src="images/788c15bf-7ed7-42ec-b015-d3e24ac7f965.png" alt="리얼 젤팁" style="left:0;top:0;width:353px;height:385px" /></div>
+      </div>
+      <div class="category__item">
+        <div class="category__info">
+          <div class="category__texts">
+            <h3 class="category__name">젤 네일 스트립</h3>
+            <p class="category__desc">손톱에 맞게 붙이고 경화해, 다채로운<br />컬러와 디자인을 즐겨보세요</p>
+          </div>
+          <a href="#" class="link-more link-more--black">보러가기<img src="icons/chevron-right.svg" alt="" /></a>
+        </div>
+        <div class="category__media media"><img src="images/6576d863-2275-492c-8b94-f29b883ac529.png" alt="젤 네일 스트립" style="left:0;top:0;width:354px;height:385px" /></div>
+      </div>
+      <div class="category__item">
+        <div class="category__info">
+          <div class="category__texts">
+            <h3 class="category__name">젤 페디 스트립</h3>
+            <p class="category__desc">발끝까지 나만의 취향을 담아, 집에서도<br />간편하게 페디를 완성하세요</p>
+          </div>
+          <a href="#" class="link-more link-more--black">보러가기<img src="icons/chevron-right.svg" alt="" /></a>
+        </div>
+        <div class="category__media media"><img src="images/0d0a6f8f-1f48-4138-b42e-ace9cf2be780.png" alt="젤 페디 스트립" style="left:-15px;top:-52px;width:369px;height:462px" /></div>
+      </div>
+      <div class="category__item">
+        <div class="category__info">
+          <div class="category__texts">
+            <h3 class="category__name">네일 강화제</h3>
+            <p class="category__desc">손톱을 보호하면서 자연스러운<br />컬러와 은은한 광택을 더해보세요</p>
+          </div>
+          <a href="#" class="link-more link-more--black">보러가기<img src="icons/chevron-right.svg" alt="" /></a>
+        </div>
+        <div class="category__media media"><img src="images/ffb0e83c-d77f-4daa-999f-01d6fd1209c5.png" alt="네일 강화제" style="left:0;top:0;width:354px;height:385px" /></div>
+      </div>
+      <div class="category__item">
+        <div class="category__info">
+          <div class="category__texts">
+            <h3 class="category__name">케어 &amp; 툴</h3>
+            <p class="category__desc">네일 준비부터 제거와 관리까지,<br />손끝을 위한 케어를 시작하세요</p>
+          </div>
+          <a href="#" class="link-more link-more--black">보러가기<img src="icons/chevron-right.svg" alt="" /></a>
+        </div>
+        <div class="category__media media"><img src="images/f9dc5951-1d27-4e30-83fd-5c5fef7fe73d.png" alt="케어 &amp; 툴" style="left:0;top:0;width:354px;height:385px" /></div>
+      </div>
+    </div>
+    <div class="category__progress"><div class="category__progress-bar" id="category-progress"></div></div>
+  </section>
+
+  <!-- New arrivals -->
+  <section class="new">
+    <div class="section-head new__head">
+      <h2 class="new__title">신상품</h2>
+      <a href="#" class="link-more">더보기<img src="icons/chevron-right.svg" alt="" /></a>
+    </div>
+    <div class="new__list">
+      <div class="product">
+        <div class="product__media media"><img src="images/fbd653410fdcc9da555a99cbec33832f.jpg" alt="" style="left:-5px;top:63.5px;width:340px;height:340px" /><img class="product__hover" src="images/d76d2760c77c3833c171260fe38b292b.jpg" alt="" style="left:-59px;top:-14px;width:447px;height:447px" /></div>
+        <div class="product__info">
+          <p class="product__name">N 크리스탈 샤워 네일</p>
+          <div class="product__row">
+            <span class="badge badge--sm">20%</span>
+            <div class="product__prices"><span class="price">13,440원</span><del class="price-old">16,800원</del></div>
+            <button class="heart" aria-label="찜하기"><img src="icons/heart.svg" alt="" /></button>
+          </div>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product__media media"><img src="images/13e7c1d3f4bcfea4d29d24e1fdc5bb10.png" alt="" style="left:0;top:63px;width:330px;height:342px" /><img class="product__hover" src="images/17a6f9790031652deadf692b6a5f41fd.jpg" alt="" style="left:-72px;top:0;width:443px;height:443px" /></div>
+        <div class="product__info">
+          <p class="product__name">N 메리 니트 네일</p>
+          <div class="product__row">
+            <span class="badge">20%</span>
+            <div class="product__prices"><span class="price">13,440원</span><del class="price-old">16,800원</del></div>
+            <button class="heart" aria-label="찜하기"><img src="icons/heart.svg" alt="" /></button>
+          </div>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product__media media"><img src="images/dc8226faf665b9968e6be40ac4ef4186.png" alt="" style="left:0;top:74px;width:330px;height:330px" /><img class="product__hover" src="images/a7e74a0aa3c2b1db16109f550aa9b9ab.jpg" alt="" style="left:-52px;top:0;width:433px;height:433px" /></div>
+        <div class="product__info">
+          <p class="product__name">N 에버그린 글로우 네일</p>
+          <div class="product__row">
+            <span class="badge">20%</span>
+            <div class="product__prices"><span class="price">11,840원</span><del class="price-old">14,800원</del></div>
+            <button class="heart" aria-label="찜하기"><img src="icons/heart.svg" alt="" /></button>
+          </div>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product__media media"><img src="images/5f13ac117b6e51d74913add5b6a50d3e.png" alt="" style="left:0;top:74px;width:330px;height:330px" /><img class="product__hover" src="images/85c574e6ae2d33c96c71755fba83dfbe.jpg" alt="" style="left:-57px;top:-11px;width:444px;height:444px" /></div>
+        <div class="product__info">
+          <p class="product__name">N 루비 봉봉 네일</p>
+          <div class="product__row">
+            <span class="badge">20%</span>
+            <div class="product__prices"><span class="price">18,320원</span><del class="price-old">22,900원</del></div>
+            <button class="heart" aria-label="찜하기"><img src="icons/heart.svg" alt="" /></button>
+          </div>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product__media media"><img src="images/34e16d79c714b53da8c4fed1d3a641b5.png" alt="" style="left:0;top:73px;width:330px;height:340px" /><img class="product__hover" src="images/f120d26c23c6798e7e68b6af86d0e9f9.jpg" alt="" style="left:-52px;top:-50px;width:491px;height:491px" /></div>
+        <div class="product__info">
+          <p class="product__name">N 스타 더스트 블러쉬 네일</p>
+          <div class="product__row">
+            <span class="badge">20%</span>
+            <div class="product__prices"><span class="price">11,840원</span><del class="price-old">14,800원</del></div>
+            <button class="heart" aria-label="찜하기"><img src="icons/heart.svg" alt="" /></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best items -->
+  <section class="best">
+    <div class="best__visual media"><img src="images/0d36430a1a3a1e1f05d33cd79f958bf7.png" alt="" style="left:0;top:0;width:719px;height:794px" /></div>
+    <div class="best__content">
+      <div class="best__head">
+        <p class="best__eyebrow">best item</p>
+        <h2 class="best__title">지금 가장 인기 있는 상품</h2>
+      </div>
+      <div class="best__body">
+        <div class="best__bar">
+          <div class="tabs best__tabs" role="tablist">
+            <button class="tab is-active" role="tab" aria-selected="true">리얼 젤텝</button>
+            <button class="tab" role="tab" aria-selected="false">젤 스트립</button>
+            <button class="tab" role="tab" aria-selected="false">젤 패디 스트립</button>
+          </div>
+          <a href="#" class="link-more">더보기<img src="icons/chevron-right.svg" alt="" /></a>
+        </div>
+        <div class="best__list">
+          <div class="best-card">
+            <div class="best-card__media media" style="background:#cbced3"><img src="images/71d67acc136dd348f824f0efcf54d44a.png" alt="" style="left:0;top:48px;width:308px;height:336px" /></div>
+            <div class="best-card__info">
+              <p class="best-card__name ellipsis">NT 스타더스트 체크 젤네일팁 [S/스퀘어]</p>
+              <div class="best-card__row">
+                <span class="badge badge--grey">18%</span>
+                <div class="best-card__prices"><span class="price">18,780원</span><del class="price-old">22,900원</del></div>
+                <button class="heart" aria-label="찜하기"><img src="icons/heart.svg" alt="" /></button>
+              </div>
+            </div>
+          </div>
+          <div class="best-card">
+            <div class="best-card__media media" style="background:#cdced2"><img src="images/41d89f8816bffd523a242003eb5234d5.png" alt="" style="left:0;top:42px;width:308px;height:342px" /></div>
+            <div class="best-card__info">
+              <p class="best-card__name">NT 블러쉬 핑크 젤네일팁 [M/오발]</p>
+              <div class="best-card__row best-card__row--wide">
+                <div class="best-card__prices"><span class="price">20,900원</span></div>
+                <button class="heart" aria-label="찜하기"><img src="icons/heart.svg" alt="" /></button>
+              </div>
+            </div>
+          </div>
+          <div class="best-card">
+            <div class="best-card__media media" style="background:#cacdd2"><img src="images/eb14db3369927243caca914ce42e6145.png" alt="" style="left:0;top:41px;width:308px;height:343px" /></div>
+            <div class="best-card__info">
+              <p class="best-card__name">NT 앱버 미스트 젤네일팁 [S/스퀘어]</p>
+              <div class="best-card__row">
+                <span class="badge badge--grey">18%</span>
+                <div class="best-card__prices"><span class="price">18,780원</span><del class="price-old">22,900원</del></div>
+                <button class="heart" aria-label="찜하기"><img src="icons/heart.svg" alt="" /></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Holiday feature -->
+  <section class="holiday">
+    <div class="holiday__bg">
+      <img src="images/243dc595-7509-4b0b-ab6b-96299a76bcf9.png" alt="" />
+    </div>
+    <div class="holiday__card">
+      <img class="holiday__product" src="images/000fdb8a-c8be-487a-8734-10c4317e3667.png" alt="N 루비 봉봉 네일" />
+      <div class="holiday__info">
+        <div class="holiday__meta">
+          <p class="holiday__name">N 루비 봉봉 네일</p>
+          <div class="holiday__row">
+            <span class="badge badge--lg">30%</span>
+            <div class="holiday__prices"><span class="holiday__price">11,760원</span><del class="holiday__price-old">16,800원</del></div>
+          </div>
+        </div>
+        <a href="#" class="holiday__link">보러가기</a>
+      </div>
+    </div>
+    <div class="holiday__text">
+      <div class="holiday__heading">
+        <p class="holiday__eyebrow">2026 F/W Early Holiday</p>
+        <h2 class="holiday__title">달콤한 설렘을<br />손끝에 물들이다</h2>
+      </div>
+      <p class="holiday__desc">선명한 루비 레드에 작은 하트와 리본을 더해,<br />사랑스러운 순간을 완성하는 네일</p>
+    </div>
+  </section>
+
+  <!-- How to -->
+  <section class="process">
+    <div class="process__head">
+      <div class="process__title-wrap"><h2 class="process__title">처음부터 완성까지, 오호라와 함께</h2></div>
+      <a href="#" class="link-more">더 알아보기<img src="icons/chevron-right.svg" alt="" /></a>
+    </div>
+    <div class="process__body">
+      <div class="process__cats" role="tablist">
+        <button class="pill is-active" role="tab" aria-selected="true">리얼 젤팁</button>
+        <button class="pill" role="tab" aria-selected="false">젤 스트립</button>
+        <button class="pill" role="tab" aria-selected="false">케어</button>
+      </div>
+      <div class="process__main">
+        <div class="process__subtabs" role="tablist">
+          <button class="subtab is-active" role="tab" aria-selected="true">리얼 젤팁 제거편</button>
+          <button class="subtab" role="tab" aria-selected="false">리얼 젤칩 부착편</button>
+        </div>
+        <div class="process__steps scroll-x">
+          <div class="step step--first">
+            <div class="step__media media"><img src="images/remove-step1.png" alt="" style="left:0;top:0;width:460px;height:470px" /></div>
+            <p class="step__label">Step 1</p>
+            <div class="step__texts">
+              <div class="step__main">
+                <p class="step__title">손톱 전체에 리무버 뿌리기</p>
+                <p class="step__desc">네일팁이 부착된 손톱 전체에 리무버를 충분히 뿌려주세요</p>
+              </div>
+              <p class="step__tip">TIP. 오호라 내추럴 그린티 3-in-1 네일 리무버를 함께 사용하시면 잔여물까지 더욱 깔끔하게 제거할 수 있습니다</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step__media media"><img src="images/remove-step2.png" alt="" style="left:0;top:0;width:460px;height:470px" /></div>
+            <div class="step__group">
+              <p class="step__label">Step 2</p>
+              <div class="step__main">
+                <p class="step__title">틈 사이에 리무버 넣기</p>
+                <p class="step__desc">네일팁 가장자리를 살짝 들어 올려 츰을 만든 뒤, 그 안쪽에도 리무버를 한 번 더 뿌려주세요</p>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step__media media"><img src="images/remove-step3.png" alt="" style="left:0;top:0;width:460px;height:470px" /></div>
+            <div class="step__group">
+              <p class="step__label">Step 3</p>
+              <div class="step__main">
+                <p class="step__title">천천히 떼어내기</p>
+                <p class="step__desc">리무버가 충분히 스며들면 네일팁을 무리하게 잡아당기지 말고, 가장자리부터 천천히 떼어내주세요</p>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step__media media"><img src="images/remove-step4.jpg" alt="" style="left:0;top:-39px;width:461px;height:576px" /></div>
+            <div class="step__group">
+              <p class="step__label">Step 4</p>
+              <div class="step__main">
+                <p class="step__title">프랩패드로 마무리하기</p>
+                <p class="step__desc">남아 있는 끈적임이나 잔여물을 프랩패드로 깨끗하게 닦아주면 제거가 완료됩니다</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nail care -->
+  <section class="care">
+    <img class="care__bg" src="images/d92b7d27521277efc3c970e541eafdb1.png" alt="" />
+    <div class="care__inner">
+      <div class="care__text">
+        <p class="care__eyebrow">Nail Care</p>
+        <div class="care__copy">
+          <h2 class="care__title">일상을 위한<br />조금 더 세심한 케어</h2>
+          <p class="care__desc">손톱의 자연스러운 윤기부터 큐티클 보습까지,<br />매일의 작은 관리로 건강하고 아름다운 손끝을 완성해 보세요</p>
+        </div>
+      </div>
+      <div class="care__list scroll-x">
+        <div class="care-card">
+          <div class="care-card__media media"><img src="images/88e647bf165e4e7ff961d2d654e082e9.png" alt="" style="left:0;top:0;width:330px;height:380px" /></div>
+          <div class="care-card__info">
+            <p class="care-card__name">큐티클 케어 세트</p>
+            <div class="care-card__row"><div class="care-card__price">32,000원</div><button class="heart" aria-label="찜하기"><img src="icons/heart-white.svg" alt="" /></button></div>
+          </div>
+        </div>
+        <div class="care-card">
+          <div class="care-card__media media"><img src="images/7865868178e3fed33223cdd5f2877eb4.png" alt="" style="left:0;top:0;width:330px;height:380px" /></div>
+          <div class="care-card__info">
+            <p class="care-card__name">강화제 &amp; 리무버</p>
+            <div class="care-card__row"><div class="care-card__price">32,000원</div><button class="heart" aria-label="찜하기"><img src="icons/heart-white.svg" alt="" /></button></div>
+          </div>
+        </div>
+        <div class="care-card">
+          <div class="care-card__media media"><img src="images/ff6cf608426e2295936b18c5930df9d7.png" alt="" style="left:0;top:0;width:330px;height:380px" /></div>
+          <div class="care-card__info">
+            <p class="care-card__name">글레이즈드시럽 강화제</p>
+            <div class="care-card__row"><div class="care-card__price">18,000원</div><button class="heart" aria-label="찜하기"><img src="icons/heart-white.svg" alt="" /></button></div>
+          </div>
+        </div>
+        <div class="care-card">
+          <div class="care-card__media media"><img src="images/7dd9ccf433db4a75527aee3e286417c0.jpg" alt="" style="left:-25px;top:0;width:380px;height:380px" /></div>
+          <div class="care-card__info">
+            <p class="care-card__name">글레이즈드시럽 강화제</p>
+            <div class="care-card__row"><div class="care-card__price">18,000원</div><span class="care-card__spacer"></span><button class="heart" aria-label="찜하기"><img src="icons/heart-white.svg" alt="" /></button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promotion banners -->
+  <section class="promo">
+    <div class="promo__row">
+      <div class="promo__item promo__item--sale media">
+        <img src="images/37156502-d168-46d0-86da-ba555c51ae87.png" alt="" style="left:0;top:0;width:960px;height:439px" />
+        <div class="promo__content promo__content--sale">
+          <div class="promo__top">
+            <div class="promo__texts">
+              <div class="promo__titles">
+                <p class="promo__eyebrow">OHORA BIG SALE</p>
+                <h3 class="promo__title">OHORA BLACK FRIDAY</h3>
+              </div>
+              <p class="promo__desc">일 년에 한 번, 가장 빛나는 혜택<br />지금 가장 갖고 싶은 네일을 특별한 가격으로 만나보세요</p>
+            </div>
+            <p class="promo__date">2026.11.16 – 2026.11.30</p>
+          </div>
+          <a href="#" class="promo__link promo__link--sale">혜택 보러가기 →</a>
+        </div>
+      </div>
+      <div class="promo__item promo__item--welcome media">
+        <img src="images/8bbe1122-1758-4782-9c8c-5575ebc9d4ec.png" alt="" style="left:405px;top:35px;width:555px;height:370px" />
+        <div class="promo__content promo__content--welcome">
+          <div class="promo__welcome-top">
+            <p class="promo__welcome-eyebrow">WELCOME TO OHORA</p>
+            <div class="promo__welcome-texts">
+              <h3 class="promo__welcome-title">첫 만남부터, 빛나는 혜택</h3>
+              <p class="promo__welcome-desc">회원가입 후 첫 구매 시 프로 젤램프 증정!<br />오호라와 함께 나만의 셀프 네일을 시작해 보세요</p>
+            </div>
+          </div>
+          <a href="#" class="promo__link promo__link--welcome">첫 구매 혜택 확인하기 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="review">
+    <div class="review__head">
+      <div class="review__texts">
+        <h2 class="review__title">손끝에서 발견한 작은 변화</h2>
+        <p class="review__sub">다양한 취향만큼 다채로운 네일 경험, 오호라와 함께한 순간들을 만나보세요</p>
+      </div>
+      <a href="#" class="link-more">더보기<img src="icons/chevron-right.svg" alt="" /></a>
+    </div>
+    <div class="review__list">
+      <div class="review-card">
+        <div class="review-card__media media"><img src="images/7415a8b2bf1048cf.png" alt="" style="left:0;top:0;width:422px;height:450px" /></div>
+        <div class="review-card__body">
+          <div class="review-card__main">
+            <div class="stars" aria-label="별점 4점"><img src="icons/star-filled.svg" alt="" /><img src="icons/star-filled.svg" alt="" /><img src="icons/star-filled.svg" alt="" /><img src="icons/star-filled.svg" alt="" /><img src="icons/star-empty.svg" alt="" /></div>
+            <p class="review-card__text">손톱 모양이 예쁘게 잡히고 광택도 마음에 들어요. 특별한 날 네일숍에 가지 않고도 원하는 분위기를 연출할 수 있어서 좋아요.</p>
+          </div>
+          <div class="review-card__meta"><span>2026.11.19</span><span>|</span><span>이**</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-card__media media"><img src="images/60d0f978f5b9c510.png" alt="" style="left:0;top:0;width:422px;height:450px" /></div>
+        <div class="review-card__body">
+          <div class="review-card__main">
+            <div class="stars" aria-label="별점 4점"><img src="icons/star-filled.svg" alt="" /><img src="icons/star-filled.svg" alt="" /><img src="icons/star-filled.svg" alt="" /><img src="icons/star-filled.svg" alt="" /><img src="icons/star-empty.svg" alt="" /></div>
+            <p class="review-card__text">디자인이 다양해서 고르는 재미가 있어요. 기분에 따라 네일을 바꾸면서 새로운 스타일을 시도하는 게 즐거워졌어요.</p>
+          </div>
+          <div class="review-card__meta"><span>2026.11.19</span><span>|</span><span>이**</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-card__media media"><img src="images/6acd6faadf750420.png" alt="" style="left:0;top:0;width:420.853px;height:450px" /></div>
+        <div class="review-card__body">
+          <div class="review-card__main">
+            <div class="stars" aria-label="별점 5점"><img src="icons/star-filled.svg" alt="" /><img src="icons/star-filled.svg" alt="" /><img src="icons/star-filled.svg" alt="" /><img src="icons/star-filled.svg" alt="" /><img src="icons/star-filled.svg" alt="" /></div>
+            <p class="review-card__text">페디를 받으러 가는 게 번거로웠는데 집에서도 간편하게 꾸밀 수 있어서 좋아요. 샌들을 신을 때마다 기분이 좋아져요.</p>
+          </div>
+          <div class="review-card__meta"><span>2026.11.19</span><span>|</span><span>이**</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-card__media media"><img src="images/934bd1340f7f9626.png" alt="" style="left:0;top:0;width:422px;height:450px" /></div>
+        <div class="review-card__body">
+          <div class="review-card__main">
+            <div class="stars" aria-label="별점 5점"><img src="icons/star-filled.svg" alt="" /><img src="icons/star-filled.svg" alt="" /><img src="icons/star-filled.svg" alt="" /><img src="icons/star-filled.svg" alt="" /><img src="icons/star-filled.svg" alt="" /></div>
+            <p class="review-card__text review-card__text--tight">손톱 주변이 건조해 보일 때마다 챙겨 바르고 있어요. 네일을 꾸미는 것뿐 아니라 평소에도 손끝을 관리하는 습관이 생겼어요.</p>
+          </div>
+          <div class="review-card__meta"><span>2026.11.19</span><span>|</span><span>이**</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand story -->
+  <section class="brand">
+    <div class="brand__bg">
+      <img src="images/69113c08-c2b8-4d4d-a202-b0e079604a0a.png" alt="" />
+    </div>
+    <div class="brand__content">
+      <div class="brand__texts">
+        <h2 class="brand__title">손끝에서 시작되는<br />나만의 특별한 순간</h2>
+        <p class="brand__desc">작은 손끝의 변화로 평범한 하루를 특별하게,<br />오호라와 함께 나만의 아름다움을 발견해 보세요</p>
+      </div>
+      <a href="#" class="brand__btn">브랜드 스토리 보러가기</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__logo"><img src="images/ohora-logo-white.png" alt="ohora" /></div>
+      <div class="footer__row">
+        <div class="footer__left">
+          <div class="footer__group">
+            <p class="footer__links"><a href="#">개인정보처리방침</a>  |  <a href="#">이용약관</a>  |  <a href="#">사용법</a></p>
+            <div class="footer__info">
+              <p class="pre">상호명: 주식회사 글루가  |  대표: 유기현</p>
+              <p>주소: 충청남도 천안시 서북구 2공단8길 45, 2층 (업성동)</p>
+              <p class="pre">사업자등록번호: 722-87-00061  |  통신판매업신고: 2017-충남천안-1055호 | 개인정보처리담당자: 정세필</p>
+            </div>
+          </div>
+          <p class="footer__copy">© Glluga Inc. All Rights Reserved.</p>
+        </div>
+        <div class="footer__right">
+          <div class="footer__cs">
+            <p class="footer__tel">고객센터 1566-0554</p>
+            <div class="footer__cs-info">
+              <a href="#">1:1 문의하기</a>
+              <p>토요일·일요일·공휴일 휴무</p>
+              <p>평일 09:00 – 18:00 (점심 12:30 – 13:30)</p>
+            </div>
+          </div>
+          <div class="footer__sns">
+            <a href="#" class="sns-insta" aria-label="Instagram"><span class="sns-insta__mask"><img src="icons/insta.svg" alt="" /></span></a>
+            <a href="#" class="sns-kakao" aria-label="KakaoTalk"><img src="icons/kakao.svg" alt="" /></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
