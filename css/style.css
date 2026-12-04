@@ -1,6 +1,6 @@
 /* ===== Reset ===== */
 *, *::before, *::after { box-sizing: border-box; }
-html, body { margin: 0; padding: 0; overflow-x: hidden; }
+html, body { margin: 0; padding: 0; overflow-x: clip; }
 body {
   font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
   color: #000;
@@ -71,7 +71,8 @@ img { display: block; }
 
 /* ===== Header ===== */
 .header {
-  position: absolute; top: 0; left: 0; z-index: 10;
+  position: sticky; top: 0; left: 0; z-index: 100;
+  margin-bottom: -76px; /* overlay the hero instead of pushing it down */
   width: 1920px; height: 76px; padding: 20px;
   display: flex; align-items: center; justify-content: space-between;
   background: #fff;
@@ -196,6 +197,8 @@ img { display: block; }
 .best__list { display: flex; align-items: center; justify-content: space-between; }
 .best-card { display: flex; flex-direction: column; gap: 16px; width: 308px; }
 .best-card__media { width: 308px; height: 384px; }
+.best-card__media > img { transition: transform 0.4s ease; }
+.best-card:hover .best-card__media > img { transform: scale(1.05); }
 .best-card__info { display: flex; flex-direction: column; gap: 6px; }
 .best-card__name { font-weight: 500; font-size: 20px; line-height: normal; letter-spacing: -0.4px; }
 .best-card__row { display: flex; align-items: center; gap: 8px; }
