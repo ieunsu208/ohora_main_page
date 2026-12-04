@@ -61,3 +61,12 @@ document.querySelectorAll('.scroll-x').forEach((el) => {
     update();
   }
 });
+
+// Up button: show after 100px of scroll, smooth-scroll to top on click
+const upBtn = document.querySelector('.up-btn');
+if (upBtn) {
+  const toggleUpBtn = () => upBtn.classList.toggle('is-visible', window.scrollY > 100);
+  toggleUpBtn();
+  window.addEventListener('scroll', toggleUpBtn, { passive: true });
+  upBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+}
