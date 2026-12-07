@@ -70,3 +70,51 @@ if (upBtn) {
   window.addEventListener('scroll', toggleUpBtn, { passive: true });
   upBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 }
+
+// Fade-up: reveal section elements as they enter the viewport.
+// Each inner array is a group; items in a group fade in one after another.
+const fadeGroups = [
+  ['.hero__eyebrow', '.hero__title', '.hero__desc'],
+  ['.category__title', '.category__sub'],
+  ['.category__item'],
+  ['.new__head'],
+  ['.new .product'],
+  ['.best__visual'],
+  ['.best__eyebrow', '.best__title', '.best__bar'],
+  ['.best-card'],
+  ['.holiday__eyebrow', '.holiday__title', '.holiday__desc'],
+  ['.holiday__card'],
+  ['.process__head', '.process__cats', '.process__subtabs'],
+  ['.process .step'],
+  ['.care__eyebrow', '.care__title', '.care__desc'],
+  ['.care-card'],
+  ['.promo__item'],
+  ['.review__head'],
+  ['.review-card'],
+  ['.brand__title', '.brand__desc', '.brand__btn'],
+];
+const STAGGER = 0.12;
+// Reveal a whole group at once, so cards clipped inside horizontal scrollers
+// (category, steps, care) still appear when the group comes into view.
+// Repeats: when every element of a group has left the viewport, it resets
+// and plays again the next time the group scrolls back in.
+const fadeGroupOf = new Map();
+const fadeIo = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    const group = fadeGroupOf.get(entry.target);
+    if (entry.isIntersecting) group.visible.add(entry.target);
+    else group.visible.delete(entry.target);
+    const show = group.visible.size > 0;
+    group.els.forEach((el) => el.classList.toggle('is-in', show));
+  });
+}, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+fadeGroups.forEach((selectors) => {
+  const els = selectors.flatMap((sel) => [...document.querySelectorAll(sel)]);
+  const group = { els, visible: new Set() };
+  els.forEach((el, i) => {
+    el.classList.add('fade-up');
+    el.style.setProperty('--fade-delay', `${(i * STAGGER).toFixed(2)}s`);
+    fadeGroupOf.set(el, group);
+    fadeIo.observe(el);
+  });
+});
